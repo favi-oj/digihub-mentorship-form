@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mentorship Application Form | DigiHub</title>
+</head>
+<body>
+  <main>
+    <h1>Mentorship Application Form</h1>
+    <p>Complete this form to apply for the DigiHub mentorship program.</p>
+
+    <form action="/mentorship-applications" method="post">
+    <fieldset>
+        <legend>Personal information</legend>
+            <p>
+                <label for="full-name">Full name (required)</label><br>
+                <input type="text" id="full-name" name="full_name" autocomplete="name" required>
+            </p>
+
+            <p>
+                <label for="email">Email address (required)</label><br>
+                <input type="email" id="email" name="email" autocomplete="email" required>
+            </p>
+
+            <p>
+                <label for="phone">Phone number (optional)</label><br>
+                <input type="tel" id="phone" name="phone" autocomplete="tel">
+            </p>
+
+            <p>
+                <label for="date-of-birth">Date of birth (optional)</label><br>
+                <input type="date" id="date-of-birth" name="date_of_birth" autocomplete="bday">
+            </p>
+    
+        <fieldset>
+            <legend>Gender (optional)</legend>
+            <div>
+                <input type="radio" id="gender-woman" name="gender" value="woman">
+                <label for="gender-woman">Woman</label>
+            </div>
+
+            <div>
+                <input type="radio" id="gender-man" name="gender" value="man">
+                <label for="gender-man">Man</label>
+            </div>
+
+            <div>
+                <input type="radio" id="gender-nonbinary" name="gender" value="nonbinary">
+                <label for="gender-nonbinary">Nonbinary<label>
+            </div>
+
+            <div>
+                <input type="radio" id="gender-prefer-not" name="gender" value="prefer_not_to_say">
+                <label for="gender-prefer-not">Prefer not to say</label>
+            </div>
+        </fieldset>
+    </fieldset>
+
+    <fieldset>
+      <legend>Development information</legend>
+        <p>
+          <label for="experience-level">Current experience level (required)</label><br>
+          <select id="experience-level" name="experience_level" required>
+            <option value="">Choose your experience level</option>
+            <option value="beginner">Beginner</option>
+            <option value="intermediate">Intermediate</option>
+            <option value="advanced">Advanced</option>
+          </select>
+        </p>
+        
+        <fieldset>
+          <legend>Areas of interest (optional, select all that apply)</legend>
+
+          <div>
+            <input type="checkbox" id="interest-web" name="interests" value="web_development">
+            <label for="interest-web">Web development</label>
+          </div>
+
+          <div>
+            <input type="checkbox" id="interest-cloud" name="interests" value="cloud">
+            <label for="interest-cloud">Cloud computing</label>
+          </div>
+
+          <div>
+            <input type="checkbox" id="interest-devops" name="interests" value="devops">
+            <label for="interest-devops">DevOps</label>
+          </div>
+
+          <div>
+            <input type="checkbox" id="interest-data" name="interests" value="data_engineering">
+            <label for="interest-data">Data engineering</label>
+          </div>
+        </fieldset>
+
+        <p>
+          <label for="learning-track">Preferred learning track (required)</label><br>
+          <select id="learning-track" name="learning_track" required>
+            <option value="">Choose your preferred track</option>
+            <option value="frontend">Front-end development</option>
+            <option value="cloud_devops">Cloud and DevOps</option>
+            <option value="data_engineering">Data engineering</option>
+          </select>
+        </p>
+
+        <p>
+          <label for="github-profile">GitHub profile URL (optional)</label><br>
+          <input type="url" id="github-profile" name="github_profile" aria-describedby="github-hint"><br>
+          <small id="github-hint">Example: https://github.com/favi-oj</small>
+        </p>
+
+        <p>
+          <label for="motivation">Why do you want to join the mentorship? (required)</label><br>
+          <small id="motivation-hint">Write 20–500 characters about what you hope to learn.</small><br>
+          <textarea id="motivation" name="motivation" rows="5" cols="40" minlength="20" maxlength="500" required aria-describedby="motivation-hint"></textarea>
+        </p>
+    </fieldset>
+
+    <fieldset>
+      <legend>Availability and agreement</legend>
+      <p>
+        <label for="availability">
+          How many hours per week can you commit? (required)
+        </label><br>
+        <input type="number" id="availability" name="hours_per_week" min="1" max="168" step="1" required aria-describedby="availability-hint"><br>
+        <small id="availability-hint">Enter a whole number from 1 to 168.</small>
+      </p>
+
+      <p id="mentorship-rules">
+        Mentorship rules: Treat other participants respectfully and notify
+        your mentor if you cannot attend a scheduled session.
+      </p>
+
+      <p>
+        <input type="checkbox" id="rules-agreement" name="rules_agreement" value="agreed" required aria-describedby="mentorship-rules">
+        <label for="rules-agreement"> 
+          I agree to the mentorship rules. (required)
+        </label>
+      </p>
+    </fieldset>
+
+    <button type="submit">Submit application</button>
+    </form>
+  </main>
+</body>
+</html>
